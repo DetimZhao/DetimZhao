@@ -1,14 +1,6 @@
 # Hi, I'm [Detim](https://detimzhao.com) 😁
 
-Software engineer. Currently open to full-time roles.
-
-Recent ASU grad (BS Software Engineering). 
-
-I'm interested in **systems**, **AI/ML**, and **data engineering**.
-
-- 🏗️ Distributed systems, HPC infrastructure, gRPC microservices
-- 🤖 RAG pipelines, clustering & sentiment analysis, computer vision  
-- 📊 ETL pipelines, time-series telemetry, sensor data processing
+Building data and AI pipelines for HPC operations at LANL. Telemetry, RAG corpora, HPC systems.
 
 ### Outside of work
 - Movies, video games, bouldering, ping pong, and custom keyboards!
